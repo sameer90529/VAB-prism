@@ -1,0 +1,151 @@
+/* ==========================================================================
+   VAB PRISM — Centralized Design Tokens
+   Light theme is the default (:root / [data-theme="light"]).
+   Dark theme overrides semantic tokens via [data-theme="dark"] / .dark.
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg-page: #ffffff;
+  --bg-subtle: #f7f8fa;
+  --bg-muted: #f0f2f6;
+  --bg-card: #ffffff;
+  --bg-card-hover: #fbfcfe;
+  --bg-elevated: #ffffff;
+  --bg-navbar: rgba(255, 255, 255, 0.84);
+  --bg-preview: #f6f7fb;
+  --bg-preview-dot: #dfe3ec;
+  --bg-code: #0f121a;
+  --bg-code-header: #161b26;
+  --bg-badge-neutral: #f1f3f7;
+  --bg-badge-accent: #f3f0ff;
+  --bg-badge-blue: #eef5ff;
+
+  /* Borders */
+  --border-subtle: #ebedf2;
+  --border-default: #e2e5ec;
+  --border-strong: #cdd2de;
+  --border-accent: rgba(109, 74, 255, 0.35);
+
+  /* Typography */
+  --text-primary: #0f1115;
+  --text-secondary: #374151;
+  --text-muted: #5f6675;
+  --text-subtle: #808796;
+  --text-inverse: #ffffff;
+  --text-code: #e6ebf5;
+
+  /* Accents — subtle violet & blue */
+  --accent-violet: #6d4aff;
+  --accent-violet-hover: #5b38f0;
+  --accent-violet-soft: rgba(109, 74, 255, 0.1);
+  --accent-blue: #2563eb;
+  --accent-blue-hover: #1d4ed8;
+  --accent-blue-soft: rgba(37, 99, 235, 0.1);
+  --accent-gradient: linear-gradient(135deg, #6d4aff 0%, #2563eb 100%);
+  --accent-gradient-soft: linear-gradient(
+    135deg,
+    rgba(109, 74, 255, 0.08) 0%,
+    rgba(37, 99, 235, 0.08) 100%
+  );
+
+  /* Status */
+  --status-ready-bg: #ecfdf3;
+  --status-ready-text: #067647;
+  --status-ready-border: #abefc6;
+  --status-planned-bg: #f4f2ff;
+  --status-planned-text: #5935d9;
+  --status-planned-border: #dcd4ff;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 17, 21, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 17, 21, 0.05), 0 1px 2px rgba(15, 17, 21, 0.03);
+  --shadow-md: 0 10px 28px rgba(15, 17, 21, 0.07), 0 2px 6px rgba(15, 17, 21, 0.03);
+  --shadow-lg: 0 20px 50px rgba(15, 17, 21, 0.1), 0 4px 12px rgba(15, 17, 21, 0.04);
+  --shadow-accent: 0 8px 24px rgba(109, 74, 255, 0.22);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Typography Families */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 150ms var(--ease-out);
+  --transition-base: 220ms var(--ease-out);
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-page: #0a0c10;
+  --bg-subtle: #10131a;
+  --bg-muted: #161a24;
+  --bg-card: #11151d;
+  --bg-card-hover: #151a24;
+  --bg-elevated: #161b26;
+  --bg-navbar: rgba(10, 12, 16, 0.84);
+  --bg-preview: #0e1219;
+  --bg-preview-dot: #232938;
+  --bg-code: #080a0f;
+  --bg-code-header: #10141e;
+  --bg-badge-neutral: #1a1f2c;
+  --bg-badge-accent: rgba(139, 108, 255, 0.14);
+  --bg-badge-blue: rgba(96, 165, 250, 0.14);
+
+  /* Borders */
+  --border-subtle: #1b202d;
+  --border-default: #232938;
+  --border-strong: #323a4e;
+  --border-accent: rgba(139, 108, 255, 0.45);
+
+  /* Typography */
+  --text-primary: #f3f5fa;
+  --text-secondary: #cfd5e2;
+  --text-muted: #9aa3b5;
+  --text-subtle: #737c90;
+  --text-inverse: #0a0c10;
+  --text-code: #e6ebf5;
+
+  /* Accents */
+  --accent-violet: #8b6cff;
+  --accent-violet-hover: #9f84ff;
+  --accent-violet-soft: rgba(139, 108, 255, 0.16);
+  --accent-blue: #60a5fa;
+  --accent-blue-hover: #7bb6fc;
+  --accent-blue-soft: rgba(96, 165, 250, 0.16);
+  --accent-gradient: linear-gradient(135deg, #8b6cff 0%, #3b82f6 100%);
+  --accent-gradient-soft: linear-gradient(
+    135deg,
+    rgba(139, 108, 255, 0.14) 0%,
+    rgba(59, 130, 246, 0.14) 100%
+  );
+
+  /* Status */
+  --status-ready-bg: rgba(16, 185, 129, 0.14);
+  --status-ready-text: #6ee7b7;
+  --status-ready-border: rgba(16, 185, 129, 0.3);
+  --status-planned-bg: rgba(139, 108, 255, 0.14);
+  --status-planned-text: #c4b5fd;
+  --status-planned-border: rgba(139, 108, 255, 0.32);
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6);
+  --shadow-accent: 0 8px 28px rgba(139, 108, 255, 0.28);
+}
